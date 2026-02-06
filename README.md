@@ -1,11 +1,39 @@
-<div align="center">
+# MarketingAI Neural Dashboard
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A high-fidelity dashboard interface featuring a standalone, animated neural network visualization tile using React, Tailwind CSS, and Framer Motion.
 
-  <h1>Built with AI Studio</h2>
+## Component: MarketingAITile
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+The `MarketingAITile` is a self-contained React component that visualizes a central intelligence node with data ingestion and decision output flows. It features simulated live data updates and complex SVG path animations.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Tech Stack
+- **React 19**: Component structure and state management.
+- **Tailwind CSS**: Utility-first styling including arbitrary values for gradients and glow effects.
+- **Framer Motion**: Complex animation sequences for SVG paths and element transitions.
+- **Lucide React**: Modern, consistent iconography.
 
-</div>
+### Usage
+
+To use the tile in your project, simply import it and drop it into a container. It is responsive and will fill its parent container.
+
+```tsx
+import MarketingAITile from './components/MarketingAITile';
+
+function MyPage() {
+  return (
+    <div className="w-full h-[600px]">
+      <MarketingAITile />
+    </div>
+  );
+}
+```
+
+### Installation Dependencies
+
+Ensure you have the following installed in your `package.json` or Import Map:
+
+- `react`
+- `react-dom`
+- `framer-motion`
+- `lucide-react`
+- `tailwindcss` (configured)
